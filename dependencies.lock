@@ -175,7 +175,7 @@ dependencies:
   idf:
     source:
       type: idf
-    version: 6.1.0
+    version: 6.1.1
   k0i05/esp_ens160:
     component_hash: 696b5b00a29370830b10fce99b4bfa46c7028e705b01b00b8a15415a34251479
     dependencies:

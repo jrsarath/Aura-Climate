@@ -1,6 +1,6 @@
 #
 # Automatically generated file. DO NOT EDIT.
-# Espressif IoT Development Framework (ESP-IDF) 6.1.0 Project Configuration
+# Espressif IoT Development Framework (ESP-IDF) 6.1.1 Project Configuration
 #
 # default:
 CONFIG_SOC_ADC_SUPPORTED=y
@@ -565,7 +565,11 @@ CONFIG_SOC_PM_SUPPORT_MAC_BB_PD=y
 # default:
 CONFIG_SOC_PM_SUPPORT_RTC_PERIPH_PD=y
 # default:
+CONFIG_SOC_PM_SUPPORT_REGDMA_TRIGGERED_PHY=y
+# default:
 CONFIG_SOC_PM_SUPPORT_PMU_MODEM_STATE=y
+# default:
+CONFIG_SOC_PM_REGDMA_MODEM_LINK_PROTECT=y
 # default:
 CONFIG_SOC_PM_SUPPORT_PMU_CLK_ICG=y
 # default:
@@ -585,13 +589,11 @@ CONFIG_SOC_PM_PAU_LINK_NUM=4
 # default:
 CONFIG_SOC_PM_PAU_REGDMA_LINK_MULTI_ADDR=y
 # default:
-CONFIG_SOC_PM_PAU_REGDMA_LINK_WIFIMAC=y
+CONFIG_SOC_PM_PAU_REGDMA_LINK_MODEM=y
 # default:
 CONFIG_SOC_PM_PAU_REGDMA_UPDATE_CACHE_BEFORE_WAIT_COMPARE=y
 # default:
 CONFIG_SOC_PM_PMU_MIN_SLP_SLOW_CLK_CYCLE_FIXED=y
-# default:
-CONFIG_SOC_PM_RETENTION_MODULE_NUM=32
 # default:
 CONFIG_SOC_PM_TOP_DEPENDS_ON_RTC_PERIPH=y
 # default:
@@ -1232,6 +1234,16 @@ CONFIG_BT_CONTROLLER_ENABLED=y
 # default:
 CONFIG_BT_ALARM_MAX_NUM=50
 # default:
+# CONFIG_BT_BLE_HOST_ALLOW_SUB_SPEC_MIN_CONN_INT is not set
+
+#
+# OSAL (OS abstraction layer)
+#
+# default:
+# CONFIG_BT_OSAL_ENABLED is not set
+# end of OSAL (OS abstraction layer)
+
+# default:
 CONFIG_BT_SMP_CRYPTO_STACK_TINYCRYPT=y
 # default:
 # CONFIG_BT_SMP_CRYPTO_STACK_MBEDTLS is not set
@@ -1323,6 +1335,16 @@ CONFIG_BT_NIMBLE_SM_SC_ONLY=0
 CONFIG_BT_NIMBLE_MAX_BONDS=3
 # default:
 # CONFIG_BT_NIMBLE_HANDLE_REPEAT_PAIRING_DELETION is not set
+# default:
+CONFIG_BT_NIMBLE_SMP_HARDENED_REPAIRING=y
+# default:
+# CONFIG_BT_NIMBLE_SMP_REQUIRE_ENC_BEFORE_REPAIR is not set
+# default:
+CONFIG_BT_NIMBLE_SMP_REMOVE_BOND_ON_PAIR_FAIL_AS_CENTRAL=y
+# default:
+# CONFIG_BT_NIMBLE_SMP_REMOVE_BOND_ON_PAIR_FAIL_AS_PRPH is not set
+# default:
+# CONFIG_BT_NIMBLE_SMP_UNBOND_ON_KEY_MISSING is not set
 # end of Security (SMP)
 
 #
@@ -1349,6 +1371,8 @@ CONFIG_BT_NIMBLE_MAX_CCCDS=8
 CONFIG_BT_NIMBLE_HS_STOP_TIMEOUT_MS=2000
 # default:
 CONFIG_BT_NIMBLE_USE_ESP_TIMER=y
+# default:
+CONFIG_BT_NIMBLE_DEFER_CONN_EVENTS_UNTIL_CONNECT=y
 # end of GAP
 
 #
@@ -1467,6 +1491,10 @@ CONFIG_BT_NIMBLE_DIS_SERVICE=y
 # default:
 # CONFIG_BT_NIMBLE_SVC_DIS_PNP_ID is not set
 # default:
+CONFIG_BT_NIMBLE_SVC_DIS_IEEE=y
+# default:
+CONFIG_BT_NIMBLE_SVC_DIS_UDI=y
+# default:
 # CONFIG_BT_NIMBLE_SVC_DIS_INCLUDED is not set
 # default:
 CONFIG_BT_NIMBLE_GAP_SERVICE=y
@@ -1568,6 +1596,8 @@ CONFIG_BT_NIMBLE_CPFD_CAFD=y
 CONFIG_BT_NIMBLE_RECONFIG_MTU=y
 # default:
 # CONFIG_BT_NIMBLE_LOW_SPEED_MODE is not set
+# default:
+# CONFIG_BT_NIMBLE_GAP_ALLOW_ADV_RESTART is not set
 # end of Extra Features
 
 #
@@ -1840,6 +1870,13 @@ CONFIG_BT_LE_DFT_SYNC_SCHED_PRIO_LEVEL=1
 
 # default:
 # CONFIG_BT_HCI_LOG_DEBUG_EN is not set
+
+#
+# BLE Profiles
+#
+# default:
+# CONFIG_BT_PRF_TASK_ENABLED is not set
+# end of BLE Profiles
 # end of Bluetooth
 
 # default:
@@ -2143,6 +2180,8 @@ CONFIG_SPI_SLAVE_ISR_IN_IRAM=y
 #
 # default:
 # CONFIG_UHCI_ISR_HANDLER_IN_IRAM is not set
+# default:
+# CONFIG_UHCI_RECV_FUNC_IN_IRAM is not set
 # default:
 # CONFIG_UHCI_ISR_CACHE_SAFE is not set
 # default:
@@ -2559,6 +2598,8 @@ CONFIG_ESP_PHY_IRAM_OPT=y
 # CONFIG_ESP_PHY_DEBUG is not set
 # default:
 CONFIG_ESP_PHY_ENABLE_VERSION_PRINT=y
+# default:
+# CONFIG_ESP_PHY_HW_SWITCH_RF is not set
 # end of PHY
 
 #
@@ -4129,6 +4170,14 @@ CONFIG_MBEDTLS_LARGE_KEY_SOFTWARE_MPI=y
 CONFIG_MBEDTLS_MPI_USE_INTERRUPT=y
 # default:
 CONFIG_MBEDTLS_MPI_INTERRUPT_LEVEL=0
+
+#
+# Security hardening
+#
+# default:
+# CONFIG_MBEDTLS_CONSTANT_TIME_PRIME_GEN is not set
+# end of Security hardening
+
 # default:
 CONFIG_MBEDTLS_HARDWARE_AES=y
 # default:
@@ -4246,6 +4295,8 @@ CONFIG_PTHREAD_TASK_NAME_DEFAULT="pthread"
 #
 # default:
 CONFIG_SD_ENABLE_SDIO_SUPPORT=y
+# default:
+CONFIG_SD_READY_POLL_PERIOD_START_US=100
 # end of SD Protocol Layer Configuration
 
 #

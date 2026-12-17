@@ -14,5 +14,5 @@
   ],
   "idf.port": "/dev/tty.usbserial-210",
   "idf.flashType": "UART",
-  "idf.currentSetup": "/Users/jrsarath/.espressif/v6.1/esp-idf"
+  "idf.currentSetup": "/Users/jrsarath/.espressif/v6.1.1/esp-idf"
 }
