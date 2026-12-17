@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/aura.svg" alt="Aura Climate Banner" width="100%" />
+  <img src="assets/aura.svg" alt="Aura IoT" width="380" />
 </p>
 
-# Aura Climate
+<h1 align="center">Aura Climate</h1>
 
 <p align="center">
   <a href="https://github.com/jrsarath/Aura-Climate/releases"><img src="https://img.shields.io/github/v/release/jrsarath/Aura-Climate?style=for-the-badge&color=2ea44f&label=Release" alt="Release" /></a>
@@ -440,7 +440,7 @@ Aura-Climate/
 ## Related Projects
 
 - [Aura Control](https://github.com/jrsarath/aura-control) — Matter-enabled smart relay and multi-gang wall switch controller.
-- [Aura Management](https://github.com/jrsarath/aura-ota) — Centralized OTA firmware distribution service and fleet management platform for Aura IoT devices.
+- [Aura Console](https://github.com/jrsarath/Aura-Console) — Centralized device lifecycle, factory provisioning, Matter identity, and OTA fleet management platform for Aura IoT devices.
 
 ---
 
